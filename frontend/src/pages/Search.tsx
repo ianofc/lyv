@@ -63,7 +63,7 @@ export default function Search() {
     const q = debouncedQuery.toLowerCase();
     
     if (q.includes('lyv') || q.includes('zios') || q.includes('ia')) {
-      return "O Lyvifi é uma rede neural social alimentada por 5 IAs (Pentaia). ZIOS orquestra, TAS recomenda, Íris informa, Heimdall protege e Thoth conecta.";
+      return "O Lyvifi é alimentado pela PentaIA: ZIOS (assistente chatbot que aprende e decide com você), TAS (algoritmo silencioso de recomendação via Talamus, Accubens e Sara), Íris (coleta de dados dentro/fora da rede), Heimdall (segurança ativa) e Mercúrio (portal que adapta as notícias da Íris ao seu perfil). Para conversas seguras, temos o Thoth.";
     }
     if (results.users.length > 0 && results.posts.length === 0) {
       return `Íris encontrou ${results.users.length} pessoa(s) correspondente(s) a "${query}". Parece que você está buscando conexões específicas.`;

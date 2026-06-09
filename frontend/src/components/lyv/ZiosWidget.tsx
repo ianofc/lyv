@@ -22,7 +22,7 @@ export function ZiosWidget() {
     // Simulação do Motor ZIOS (No futuro, baterá na API /api/zios/ask)
     setTimeout(() => {
       let resposta = "Estou processando seu pedido. Meus núcleos lógicos estão mapeando o Multiverso IO.";
-      if (currentInput.toLowerCase().includes('quem é você')) resposta = "Sou o ZIOS (Zona de Inteligência Operacional Suprema). Eu gerencio a harmonia entre o TAS, Íris, Heimdall e Thoth.";
+      if (currentInput.toLowerCase().includes('quem é você')) resposta = "Sou o ZIOS (Zona de Inteligência Operacional Suprema), seu assistente chatbot. Começo ajudando você como um tutorial de jogo, mas vou aprendendo com suas interações para otimizar o sistema e tomar decisões autônomas com você no Multiverso.";
       if (currentInput.toLowerCase().includes('ajuda')) resposta = "Você pode me pedir para escrever um post para você, resumir as notícias do Mercúrio, ou alterar configurações do sistema.";
       
       setHistory(prev => [...prev, { role: 'zios', text: resposta }]);
